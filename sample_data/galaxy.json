@@ -1,0 +1,40 @@
+{
+    "galaxies": [
+        {
+            "id": 1,
+            "name": "Milky Way",
+            "type": "Spiral",
+            "discoveryYear": 1610,
+            "distanceLightYears": 0,
+            "diameter": 100000,
+            "stars": 100000000000
+        },
+        {
+            "id": 2,
+            "name": "Andromeda",
+            "type": "Spiral",
+            "discoveryYear": 964,
+            "distanceLightYears": 2537000,
+            "diameter": 220000,
+            "stars": 1000000000000
+        },
+        {
+            "id": 3,
+            "name": "Triangulum",
+            "type": "Spiral",
+            "discoveryYear": 1654,
+            "distanceLightYears": 3000000,
+            "diameter": 50000,
+            "stars": 40000000000
+        },
+        {
+            "id": 4,
+            "name": "Sombrero",
+            "type": "Elliptical",
+            "discoveryYear": 1781,
+            "distanceLightYears": 29350000,
+            "diameter": 50000,
+            "stars": 100000000000
+        }
+    ]
+}

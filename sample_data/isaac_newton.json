@@ -1,0 +1,25 @@
+{
+    "name": "Isaac Newton",
+    "born": "1642-12-25",
+    "died": "1726-03-20",
+    "nationality": "English",
+    "occupation": "Physicist, Mathematician, Astronomer",
+    "education": {
+        "school": "The King's School",
+        "university": "Trinity College, Cambridge"
+    },
+    "major_works": [
+        "Philosophiæ Naturalis Principia Mathematica",
+        "Opticks"
+    ],
+    "contributions": [
+        "Laws of Motion",
+        "Law of Universal Gravitation",
+        "Calculus",
+        "Reflecting Telescope"
+    ],
+    "awards": [
+        "Fellow of the Royal Society",
+        "President of the Royal Society"
+    ]
+}
